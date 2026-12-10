@@ -54,13 +54,4 @@ export const getUser = async (req,res)=>{
 }
 
 
-//api to get published image
-export const getPublishedImages = async (req,res)=>{
-    try {
-        
-        
-    } catch (err) {
-        
-    }
-}
 
